@@ -198,6 +198,7 @@ pk-ecommerce-end-to-end-analytics/
 │   ├── Overview.jpg
 │   ├── Payments.jpg
 │   ├── Category & Revenue.jpg
+│   ├── Risk_and_Priorities.jpg
 │   └── Insights.jpg
 │
 ├── requirements.txt
@@ -333,7 +334,7 @@ This query compares COD and Prepaid orders based on cancellation, refund, and ov
 - `powerbi/E-Commerce-Project.pbix`
 - `powerbi/E-Commerce-Dashboard.pdf`
 
-The Power BI report contains four interactive pages designed for executive-level decision-making.
+The Power BI report contains five interactive pages designed for executive-level decision-making.
 
 ### Dashboard Preview
 
@@ -361,7 +362,7 @@ The Power BI report contains four interactive pages designed for executive-level
 
 #### 3. Category & Revenue Analysis
 
-![Category Dashboard](images/Category & Revenue.jpg)
+![Category Dashboard](images/Category%20%26%20Revenue.jpg)
 
 - Total Revenue Lost: Rs 2.80 Billion
 - Revenue Loss Percentage: 67.5%
@@ -369,13 +370,26 @@ The Power BI report contains four interactive pages designed for executive-level
 - Category-wise Revenue Leakage
 - Discount Band Failure Analysis
 
-#### 4. Insights & Recommendations
+#### 4. Risk & Priorities
+
+![Risk and Priorities Dashboard](images/Risk_and_Priorities.jpg)
+
+- High-Value COD Failed Rate: 39.4%
+- Other COD Failed Rate: 21.7%
+- High-Value COD Order Lines: 91,802
+- Priority Categories Bubble Chart: order volume vs. failure rate, with bubble size showing lost value
+- Failure Heatmap by Order Value Band and Payment Type
+- Risk Segment Comparison: Prepaid 63.0%, COD high value 39.4%, COD low value 21.7%
+
+**What this page shows:** High-value COD orders (High and Premium bands) fail about 1.8 times as often as lower-value COD orders. Mobiles & Tablets is the only category that combines high volume, a failure rate above 50%, and the largest loss, making it the first place to act.
+
+#### 5. Insights & Recommendations
 
 ![Insights Dashboard](images/Insights.jpg)
 
 - Major Business Findings
 - Payment Failure Patterns
-- High-Risk Customer Segments
+- High-Risk COD Order Segments
 - Revenue Leakage Drivers
 - Strategic Business Recommendations
 
@@ -386,6 +400,7 @@ The Power BI report contains four interactive pages designed for executive-level
 - Payment Type Filter
 - KPI Cards
 - Monthly Trend Analysis
+- Bubble Chart and Heatmap Table
 - Dynamic Visualizations
 - DAX Measures
 
@@ -437,7 +452,7 @@ COD failure rates increase with order value:
 | High | 34.7% |
 | Premium | 51.8% |
 
-**Finding:** High and Premium COD orders experience a combined failure rate of 40.27%, compared with 21.65% for lower-value COD orders.
+**Finding:** High and Premium COD orders experience a combined failure rate of 39.4% (91,802 order lines), compared with 21.7% for Low and Medium COD orders (171,688 order lines), about 1.8 times higher.
 
 ### 4. Category-Wise Revenue Leakage
 
@@ -460,6 +475,8 @@ Five categories exceeded a 50% failure rate:
 | Entertainment | Rs 317M |
 
 **Finding:** The top three categories contribute approximately 85% of total lost revenue.
+
+**Priority:** Mobiles & Tablets is the only category that combines high volume (115,118 order lines), a failure rate above 50% (56.6%), and the largest loss, so it is the first place to act.
 
 ### 5. Fashion Experiences Higher Refund Rates
 
